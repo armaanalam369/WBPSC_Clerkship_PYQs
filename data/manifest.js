@@ -61,7 +61,14 @@ window.SESSIONS = [
   { id: '2019-d1-s1', year: 2019, day: 1, shift: 1, date: '2020-01-25', file: 'data/2019-d1-s1.js' },
   { id: '2019-d1-s2', year: 2019, day: 1, shift: 2, date: '2020-01-25', file: 'data/2019-d1-s2.js' },
   { id: '2009-d1-s1', year: 2009, day: 1, shift: 1, date: '2009-03-08', file: 'data/2009-d1-s1.js' },
-  { id: '2009-d1-s2', year: 2009, day: 1, shift: 2, date: '2009-03-08', file: 'data/2009-d1-s2.js' }
+  { id: '2009-d1-s2', year: 2009, day: 1, shift: 2, date: '2009-03-08', file: 'data/2009-d1-s2.js' },
+  { id: '2007-d1-s1', year: 2007, day: 1, shift: 1, date: '2008-06-15', file: 'data/2007-d1-s1.js' },
+  { id: '2007-d1-s2', year: 2007, day: 1, shift: 2, date: '2008-06-15', file: 'data/2007-d1-s2.js' },
+  { id: '2006-d1-s1', year: 2006, day: 1, shift: 1, date: '2007-01-07', file: 'data/2006-d1-s1.js' },
+  { id: '2005-d1-s1', year: 2005, day: 1, shift: 1, date: '2005-12-04', file: 'data/2005-d1-s1.js' },
+  { id: '2004-d1-s1', year: 2004, day: 1, shift: 1, date: '2004-12-19', file: 'data/2004-d1-s1.js' }
+];
+
 ];
 
 /* ---- Motivational quotes (one per day) ---- */
