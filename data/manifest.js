@@ -70,8 +70,6 @@ window.SESSIONS = [
   { id: '2004-d1-s1', year: 2004, day: 1, shift: 1, date: '2004-12-19', file: 'data/2004-d1-s1.js' }
 ];
 
-];
-
 /* ---- Motivational quotes (one per day) ---- */
 window.QUOTES = [
   'A clerk’s desk is built one correct answer at a time.',
